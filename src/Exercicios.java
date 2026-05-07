@@ -1,7 +1,7 @@
 import java.util.Scanner;
 
-public class Execicios {
-    static void main(String[] args) {
+public class Exercicios {
+    public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
         System.out.println("digite um numero inteiro para descobrir se é par ou ímpar: ");
         int num1 = scanner.nextInt();
@@ -42,6 +42,17 @@ public class Execicios {
 
         int ageInDay = (years * 365) + (months * 30) + days;
 
-        System.out.println("Sua idade em dias é: " + ageInDay + "dias");
+        System.out.println("Sua idade em dias é: " + ageInDay + " dias");
+
+        // segundo exercício - media de 8,9 e 7, média de 4,5 e 6, tirar a média das médias.
+
+        double media1 = (8 + 9 + 7) / 3;
+        System.out.println("a média dos números 8, 9 e 7 é: " + media1);
+
+        double media2 = (4 + 5 + 6) / 3;
+        System.out.println("a média dos números 4, 5 e 6 é: " + media2);
+
+        double mediaDasMedias = (media1 + media2) / 2;        
+        System.out.println("a média dessas medias é: " + mediaDasMedias);
     }
 }
