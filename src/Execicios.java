@@ -30,6 +30,18 @@ public class Execicios {
             System.out.println("os numeros são diferentes e o número " + num3 + " é maior que o " + num2);
         }
 
+        // esse é um execício do curso da alura
 
+        //mostrar a idade de uma pessoa em dias
+        System.out.println("digite seus anos de vida: ");
+        int years = scanner.nextInt();
+        System.out.println("digite seus meses de vida: ");
+        int months = scanner.nextInt();
+        System.out.println("digite o que sobra em dias: ");
+        int days = scanner.nextInt();
+
+        int ageInDay = (years * 365) + (months * 30) + days;
+
+        System.out.println("Sua idade em dias é: " + ageInDay + "dias");
     }
 }
