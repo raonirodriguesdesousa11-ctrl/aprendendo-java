@@ -61,5 +61,7 @@ public class Exercicios {
         double saldoReajuste = saldo1 * 0.01 + saldo1;
 
         System.out.println("saldo com reajuste: " + saldoReajuste);
+
+        
     }
 }

@@ -1,7 +1,7 @@
 import java.util.Scanner;
 
 public class Desafio {
-    static void main(String[] args) {
+    public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
         String name = "Raoni Rodrigues de Sousa";
         double balance = 1000;
