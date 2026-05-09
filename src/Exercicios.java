@@ -55,12 +55,29 @@ public class Exercicios {
         double mediaDasMedias = (media1 + media2) / 2;        
         System.out.println("a média dessas medias é: " + mediaDasMedias);
 
+        // terceiro exercício - saldo com reajuste de 1%
+
         System.out.println("digite um saldo e reajustarei à 1%: ");
         double saldo1 = scanner.nextDouble();
         
         double saldoReajuste = saldo1 * 0.01 + saldo1;
 
         System.out.println("saldo com reajuste: " + saldoReajuste);
+
+        //quarto exercício - IPI sobre produto.
+        //para me ajudar a aprender POO, irei fazer esse exercício com orientado a objetos
+
+        Produtos pecas = new Produtos();
+
+        pecas.valor1 = 233.00;
+        pecas.valor2 = 398.00;
+
+        pecas.quantidade1 = 3;
+        pecas.quantidade2 = 5;
+
+        System.out.println("valor de produtos com IPI: " + pecas.ipiSobreProdutos(23));
+
+
 
         
     }
