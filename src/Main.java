@@ -25,7 +25,5 @@ public class Main{
         int intFahrenheit = (int) degreesFahrenheit;
 
         System.out.println(intFahrenheit);
-
-        HelloWorld.Main();
     }
 }

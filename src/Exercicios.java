@@ -87,7 +87,16 @@ public class Exercicios {
 
         System.out.printf("Você ganha o equivalente a %.2f salários mínimos.%n", quantidadeSalarioMinimo);
 
+        //sexto exercício (ultimo) - antecessor e sucessor de um número
 
-        
+        System.out.println("digite um número para descobrir seu antecessor e seu sucessor: ");
+        int numero = scanner.nextInt();
+
+        int numeroAntecessor = numero - 1;
+        int numeroSucessor = numero + 1;
+
+        System.out.printf("o antecessor do número %,d é %,d.%n", numero, numeroAntecessor);
+        System.out.printf("o sucessor do número %,d é %,d.%n", numero, numeroSucessor);
+
     }
 }
