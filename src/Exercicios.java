@@ -77,6 +77,15 @@ public class Exercicios {
 
         System.out.println("valor de produtos com IPI: " + pecas.ipiSobreProdutos(23));
 
+        //quinto exercício - calcular quantos salários mínimos uma pessoa recebe com base no salário que ela informar
+
+        System.out.println("digite o seu salário:");
+        double salario = scanner.nextDouble();
+        double salarioMinimo = 788.00;
+
+        double quantidadeSalarioMinimo = salario / salarioMinimo;
+
+        System.out.printf("Você ganha o equivalente a %.2f salários mínimos.%n", quantidadeSalarioMinimo);
 
 
         
