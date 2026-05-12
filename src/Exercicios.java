@@ -98,5 +98,6 @@ public class Exercicios {
         System.out.printf("o antecessor do número %,d é %,d.%n", numero, numeroAntecessor);
         System.out.printf("o sucessor do número %,d é %,d.%n", numero, numeroSucessor);
 
+        scanner.close();
     }
 }
