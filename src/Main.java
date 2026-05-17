@@ -1,3 +1,6 @@
+import java.util.ArrayList;
+import br.com.raoni.desafiomusical.Musicas;
+
 public class Main{
     static void main(String[] args) {
         System.out.println("Hello World!!");
@@ -25,5 +28,8 @@ public class Main{
         int intFahrenheit = (int) degreesFahrenheit;
 
         System.out.println(intFahrenheit);
+        
+        ArrayList<Musicas> listaDeMusicas = new ArrayList<>();
+
     }
 }

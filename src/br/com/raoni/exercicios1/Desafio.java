@@ -1,3 +1,5 @@
+package br.com.raoni.exercicios1;
+
 import java.util.Scanner;
 
 public class Desafio {

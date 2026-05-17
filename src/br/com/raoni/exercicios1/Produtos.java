@@ -1,3 +1,5 @@
+package br.com.raoni.exercicios1;
+
 public class Produtos {
     int codigo1;
     int codigo2;
