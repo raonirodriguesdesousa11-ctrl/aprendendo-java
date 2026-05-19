@@ -25,6 +25,8 @@ public class Main {
         listaDePessoas.add(joao);
 
         System.out.println(listaDePessoas);
+        System.out.println(listaDePessoas.size());
+        System.out.println(listaDePessoas.get(0));
 
 
     }
