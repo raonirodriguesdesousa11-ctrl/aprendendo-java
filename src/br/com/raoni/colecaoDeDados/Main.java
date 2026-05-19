@@ -8,17 +8,9 @@ public class Main {
 
         ArrayList<Pessoa> listaDePessoas = new ArrayList<>();
 
-        Pessoa joao = new Pessoa();
-        Pessoa maria = new Pessoa();
-        Pessoa pedro = new Pessoa();
-
-        pedro.setName("Pedro");
-        maria.setName("Maria");
-        joao.setName("João");
-
-        pedro.setAge(12);
-        maria.setAge(33);
-        joao.setAge(344);
+        Pessoa joao = new Pessoa("joão", 12);
+        Pessoa maria = new Pessoa("maria", 23);
+        Pessoa pedro = new PessoaMorta("pedro", 78, 1999);
 
         listaDePessoas.add(pedro);
         listaDePessoas.add(maria);
