@@ -1,7 +1,6 @@
 package br.com.raoni.colecaoDeDados;
 
 import java.util.ArrayList;
-import br.com.raoni.colecaoDeDados.Pessoa;
 
 public class Main {
    public static void main(String[] args) {
